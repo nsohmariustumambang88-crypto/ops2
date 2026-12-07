@@ -41,8 +41,8 @@ export default function AdminLoginPage() {
         {/* Logo */}
         <div className='text-center mb-8'>
           <Link href='/' className='inline-block'>
-            <h1 className='text-3xl font-bold text-white'>OPS</h1>
-            <p className='text-primary text-sm'>ADMIN DASHBOARD</p>
+            <img src='/images/logo/logo.webp' alt='OPS Logistics' className='h-20 w-auto mx-auto rounded-lg bg-white p-2' />
+            <p className='text-primary text-sm mt-3'>ADMIN DASHBOARD</p>
           </Link>
         </div>
 
